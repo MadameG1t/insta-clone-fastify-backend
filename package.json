@@ -15,7 +15,6 @@
     "lint": "eslint .",
     "test": "jest"
   },
-
   "keywords": [],
   "author": "",
   "license": "ISC",
